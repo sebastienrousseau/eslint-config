@@ -59,7 +59,7 @@
     "eslint": ">=9.0.0"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.9",
+    "@sebastienrousseau/config-kit": "^0.0.10",
     "eslint": "10.15.0"
   },
   "engines": {
