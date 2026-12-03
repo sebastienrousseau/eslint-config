@@ -258,7 +258,7 @@ make test
 
 ## Security
 
-- **Private Reporting**: Report security vulnerabilities by emailing **<sebastian.rousseau@gmail.com>**. Expect an initial response within 48 hours and a mitigation plan within 7 days.
+- **Private Reporting**: Report security vulnerabilities through [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/eslint-config/security/advisories/new). Expect an initial response within 48 hours and a mitigation plan within 7 days.
 - **Commit Integrity**: All commits on `main` and release tags are cryptographically signed.
 - **Release Signing Key**: The release-signing PGP key is published in [`KEYS.asc`](KEYS.asc).
 - **Supply Chain**: Monitored continuously via Dependabot, CodeQL, and SLSA provenance. See [`SECURITY.md`](SECURITY.md) for details.

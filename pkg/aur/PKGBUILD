@@ -1,4 +1,4 @@
-# Maintainer: Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# Maintainer: Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 pkgname=nodejs-sebastienrousseau-eslint-config
 pkgver=0.0.9
 pkgrel=1
