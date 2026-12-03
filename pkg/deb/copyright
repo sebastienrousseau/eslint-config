@@ -3,7 +3,7 @@ Upstream-Name: @sebastienrousseau/eslint-config
 Source: https://github.com/sebastienrousseau/eslint-config
 
 Files: *
-Copyright: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+Copyright: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 License: Apache-2.0 or MIT
 
 License: Apache-2.0
