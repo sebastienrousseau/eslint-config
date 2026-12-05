@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- The minimatch `overrides` floor rises to ^11.0.9, moving
+  `package-lock.json` past GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4 and
+  GHSA-hqmv-qgp3-jx75.
+
+### Changed
+
+- eslint (development) moves to 10.16.0 (#52) and
+  `@sebastienrousseau/config-kit` to 0.0.10 (#51).
+
 ## [0.0.9] - 2026-11-16
 
 ### Changed
