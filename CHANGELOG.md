@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The minimatch `overrides` floor rises to ^11.0.9, moving
   `package-lock.json` past GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4 and
   GHSA-hqmv-qgp3-jx75.
+- `package-lock.json` moves cross-spawn 7.0.6 to 7.1.1 through an
+  `overrides` entry (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f).
 
 ### Changed
 
