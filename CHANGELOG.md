@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- The minimatch `overrides` floor rises to ^11.0.9, moving
+  `package-lock.json` past GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4 and
+  GHSA-hqmv-qgp3-jx75.
+- `package-lock.json` moves cross-spawn 7.0.6 to 7.1.2 through an
+  `overrides` entry (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f; 7.1.2 is Dependabot #54).
+
+### Changed
+
+- eslint (development) moves to 10.16.0 (#52) and
+  `@sebastienrousseau/config-kit` to 0.0.10 (#51).
+
 ## [0.0.9] - 2026-11-16
 
 ### Changed
