@@ -15,7 +15,7 @@ permissions:
 jobs:
   ci:
     name: Conformance
-    uses: sebastienrousseau/config/.github/workflows/reusable-ci.yml@b565e0d215295fe5d67160bb3f5cab78d72abae8 # main
+    uses: sebastienrousseau/config/.github/workflows/reusable-ci.yml@991443fb00eed46d081c77a5a0d86b2a5c08d161 # main
     with:
       node-versions: '["20","22","24"]'
       os: '["ubuntu-latest","macos-latest","windows-latest"]'
